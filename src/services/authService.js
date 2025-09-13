@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://ec2-3-110-147-83.ap-south-1.compute.amazonaws.com:8081/auth";
+const API_URL = "ec2-18-212-241-74.compute-1.amazonaws.com";
 
 export const login = async (username, password) => {
   const response = await axios.post(`${API_URL}/login`, { username, password });
